@@ -39,8 +39,8 @@ subtitle = ""
 </p>
 
 <p style="line-height:1.3">
-  <span class="award"><b>KAIST–Qualcomm Innovation Award</b></span><br>
-  <span class="award-description">Recognized as one of the top-performing teams in the KAIST–Qualcomm AI Hackathon (2023).</span>
+  <span class="award"><b>Qualcomm–KAIST Innovation Award</b></span><br>
+  <span class="award-description">Recognized as one of the top-performing teams in the Qualcomm–KAIST AI Hackathon (2023).</span>
 </p>
 
 <p style="line-height:1.3">
