@@ -45,7 +45,7 @@ subtitle = ""
 
 <p style="line-height:1.3">
   <span class="award"><b>Dean’s List</b></span><br>
-  <span class="award-description">Awarded to the top 3% of 2,900+ students in the College of Engineering, KAIST (2020).</span>
+  <span class="award-description">Awarded for academic excellence, ranking in the top 3% of KAIST’s School of Freshman (2020).</span>
 </p>
 
 <p style="line-height:1.3">
