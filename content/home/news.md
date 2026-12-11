@@ -41,6 +41,10 @@ td, th {
             <th></th>
          </tr>
          <tr>
+            <td><b>Nov. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
+            <td>🎉 Selected as one of the 30 finalists for <a class='ref' href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-south-korea">Qualcomm Innovation Fellowship Korea</a>.</td>
+         </tr>
+         <tr>
             <td><b>Oct. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
             <td>👨‍💻 Visiting Researcher @ MLBio Lab, EPFL (Lausanne, Switzerland).</td>
          </tr>
@@ -76,10 +80,10 @@ td, th {
             <td><b>Feb. 2024</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
             <td>:mortar_board: I graduated from KAIST with a bachelor's degree in Computer Science.</td>
          </tr>
-         <tr>
+         <!-- <tr>
             <td><b>Jun. 2023</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
             <td>🏫 Undergraduate Researcher @ <a class='ref' href="https://nmsl.kaist.ac.kr/">MIIL</a>, KAIST.</td>
-         </tr>
+         </tr> -->
          <!-- <tr>
             <td><b>Aug. 2025</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
             <td>:sparkling_heart: Started my Ph.D. at Carnegie Mellon University</td>
