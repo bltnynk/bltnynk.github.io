@@ -187,7 +187,8 @@ I am a M.S. student at <a class='ref' href="https://gsai.kaist.ac.kr/">KAIST AI<
 
 My research focuses on <b>reinforcement learning for foundation models</b>, spanning LLM reasoning and generative modeling. My long-term vision is to develop <b>general-purpose, self-improving
 foundation models</b> that can autonomously improve through fine-grained and self-supervised RL.
-<em><b>I am looking for PhD opportunities, starting in 2027 Fall.</b></em>
+
+<em><b>I am looking for PhD opportunities starting in Fall 2027.</b></em>
 
 Outside of research, I’m deeply passionate about cinema and photography (but not a pro by any means!).
 
