@@ -41,6 +41,10 @@ td, th {
             <th></th>
          </tr>
          <tr>
+            <td><b>Dec. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
+            <td>🎉 One paper has been accepted to ICLR 2027. The work was done during my internship at Adobe Research.</td>
+         </tr>
+         <tr>
             <td><b>Nov. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
             <td>🎉 Selected as one of the 30 finalists for <a class='ref' href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-south-korea">Qualcomm Innovation Fellowship Korea</a>.</td>
          </tr>
