@@ -183,7 +183,7 @@ a:hover {
 Hey there! Glad to have you here. Call me <b>Long</b> for short 😆.
 <div class='br'><br></div>
 
-I am a M.S. student at <a class='ref' href="https://gsai.kaist.ac.kr/">KAIST AI</a>, co-advised by <a class='ref' href="https://mli.kaist.ac.kr/people/">Eunho Yang</a> and <a class='ref' href="https://laiviet.github.io/">Viet Lai</a>. I am also a visiting researcher at EPFL, advised by <a class='ref' href="https://brbiclab.epfl.ch/">Maria Brbić</a>. I spent the summer of 2026 as an intern at Adobe Research. Previously, I received my B.S. degree in Computer Science at <a class='ref' href="https://www.kaist.ac.kr/en/">KAIST</a>, advised by <a class='ref' href="https://sites.google.com/site/wewantsj/">Sung-Ju Lee</a>.
+I am a visiting researcher at EPFL, advised by <a class='ref' href="https://brbiclab.epfl.ch/">Maria Brbić</a>. I am also a M.S. student at <a class='ref' href="https://gsai.kaist.ac.kr/">KAIST AI</a>, co-advised by <a class='ref' href="https://mli.kaist.ac.kr/people/">Eunho Yang</a> and <a class='ref' href="https://laiviet.github.io/">Viet Lai</a>. I spent the summer of 2026 as an intern at Adobe Research. Previously, I received my B.S. degree in Computer Science at <a class='ref' href="https://www.kaist.ac.kr/en/">KAIST</a>, advised by <a class='ref' href="https://sites.google.com/site/wewantsj/">Sung-Ju Lee</a>.
 
 My research focuses on <b>reinforcement learning for foundation models</b>, spanning LLM reasoning and generative modeling. My long-term vision is to develop <b>general-purpose, self-improving
 foundation models</b> that can autonomously improve through fine-grained and self-supervised RL.
