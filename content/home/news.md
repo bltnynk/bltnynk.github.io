@@ -42,7 +42,7 @@ td, th {
          </tr>
          <tr>
             <td><b>Dec. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
-            <td>🎉 One paper has been accepted to ICLR 2027. The work was done during my internship at Adobe Research.</td>
+            <td>🎉 My work during the summer internship at Adobe has been accepted to ICLR 2027.</td>
          </tr>
          <tr>
             <td><b>Nov. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
@@ -50,7 +50,7 @@ td, th {
          </tr>
          <tr>
             <td><b>Oct. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
-            <td>👨‍💻 Visiting Researcher @ MLBio Lab, EPFL (Lausanne, Switzerland).</td>
+            <td>👨‍💻 Visiting Researcher @ MLBio Lab, EPFL (Lausanne, Vaud, Switzerland).</td>
          </tr>
          <tr>
             <td><b>May. 2026</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
@@ -74,7 +74,7 @@ td, th {
          </tr>
          <tr>
             <td><b>Feb. 2025</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
-            <td>🏫 I started my M.S. at KAIST AI.</td>
+            <td>🏫 Started my M.S. at KAIST AI.</td>
          </tr>
          <tr>
             <td><b>Sep. 2024</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
@@ -82,7 +82,7 @@ td, th {
          </tr>
          <tr>
             <td><b>Feb. 2024</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
-            <td>:mortar_board: I graduated from KAIST with a bachelor's degree in Computer Science.</td>
+            <td>:mortar_board: Graduated from KAIST (B.S. in Computer Science)</td>
          </tr>
          <!-- <tr>
             <td><b>Jun. 2023</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
