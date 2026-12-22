@@ -82,7 +82,7 @@ td, th {
          </tr>
          <tr>
             <td><b>Feb. 2024</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
-            <td>:mortar_board: Graduated from KAIST (B.S. in Computer Science)</td>
+            <td>:mortar_board: Graduated from KAIST (B.S. in Computer Science).</td>
          </tr>
          <!-- <tr>
             <td><b>Jun. 2023</b> &nbsp; &nbsp; &nbsp; &nbsp;</td>
